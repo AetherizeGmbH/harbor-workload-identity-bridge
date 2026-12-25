@@ -13,7 +13,7 @@
 
 FROM gcr.io/go-containerregistry/crane:v0.22.1@sha256:1f968817b95790bed063f71175aa6b8ff879fa17064020415f3e18bb6e6a36e1 AS crane
 
-FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 # Both base images are pinned by digest (Renovate bumps them); the
 # packages come from the Alpine CDN at build time. A failed fetch there
 # makes `apk add` exit non-zero (CI saw exit 4) and, with it, the whole e2e
